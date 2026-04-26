@@ -1,0 +1,2 @@
+# mlStrkanalystsvm
+model svm
